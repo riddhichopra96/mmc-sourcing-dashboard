@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MMC Sourcing Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+Pro:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  :root {
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F7F6F2;
+    --bg-tertiary: #FBFAF7;
+    --text-primary: #1A1A1A;
+    --text-secondary: #6B6B6B;
+    --text-tertiary: #9B9B9B;
+    --border: rgba(0,0,0,0.08);
+    --accent: #0F6E56;
+    --accent-light: #E1F5EE;
+    --accent-mid: #1D9E75;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: 'Source Serif Pro', 'Iowan Old Style', Baskerville, 'Times New Roman', serif;
+    --font-mono: 'SF Mono', Monaco, 'Inconsolata', monospace;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+  }
+  body { font-family: var(--font-sans); color: var(--text-primary); background: var(--bg-primary); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+
+  .auth-gate { position: fixed; inset: 0; background: var(--bg-primary); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+  .auth-card { width: 100%; max-width: 360px; padding: 40px 32px; }
+  .auth-mark { width: 3px; height: 40px; background: var(--accent); margin-bottom: 24px; }
+  .auth-org { font-size: 10px; letter-spacing: 3px; color: var(--text-secondary); text-transform: uppercase; margin-bottom: 8px; }
+  .auth-title { font-family: var(--font-serif); font-size: 28px; font-weight: 500; margin-bottom: 32px; line-height: 1; }
+  .auth-input { width: 100%; padding: 12px 14px; font-size: 14px; border: 1px solid var(--border); border-radius: var(--radius-md); margin-bottom: 12px; font-family: inherit; }
+  .auth-input:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: var(--accent); }
+  .auth-btn { width: 100%; padding: 12px; font-size: 14px; background: var(--accent); color: white; border: none; border-radius: var(--radius-md); cursor: pointer; font-weight: 500; font-family: inherit; }
+  .auth-btn:hover { background: #0a574b; }
+  .auth-error { font-size: 12px; color: #C0392B; margin-top: 8px; }
+
+  .container { max-width: 960px; margin: 0 auto; padding: 40px 32px 80px; }
+
+  .masthead { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 18px; border-bottom: 1px solid var(--text-primary); margin-bottom: 16px; gap: 16px; flex-wrap: wrap; }
+  .masthead-l { display: flex; align-items: center; gap: 12px; }
+  .masthead-mark { width: 3px; height: 40px; background: var(--accent); }
+  .masthead-text { display: flex; flex-direction: column; gap: 4px; }
+  .masthead-org { font-size: 10px; letter-spacing: 3px; color: var(--text-secondary); text-transform: uppercase; }
+  .masthead-title { font-family: var(--font-serif); font-size: 28px; font-weight: 500; line-height: 1; }
+  .masthead-r { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+  .masthead-issue { font-family: var(--font-serif); font-size: 12px; font-style: italic; color: var(--text-secondary); }
+  .masthead-live { display: flex; align-items: center; gap: 6px; font-size: 10px; color: var(--text-secondary); }
+  .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-mid); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+  .tabs { display: flex; gap: 0; border-bottom: 0.5px solid var(--border); margin-bottom: 40px; overflow-x: auto; }
+  .tab { padding: 12px 18px 14px; font-size: 12px; color: var(--text-secondary); border-bottom: 2px solid transparent; letter-spacing: 0.3px; cursor: pointer; white-space: nowrap; transition: color 0.15s, border-color 0.15s; }
+  .tab:hover { color: var(--text-primary); }
+  .tab.active { color: var(--text-primary); border-bottom-color: var(--accent); font-weight: 500; }
+  .tab-count { font-size: 10px; color: var(--text-tertiary); margin-left: 4px; }
+
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  .kicker { font-size: 10px; letter-spacing: 2px; color: var(--text-tertiary); text-transform: uppercase; margin-bottom: 14px; display: flex; align-items: baseline; justify-content: space-between; }
+  .kicker-accent { color: var(--accent); }
+  .kicker-link { font-size: 10px; letter-spacing: 0.3px; color: var(--accent); text-transform: none; font-weight: 500; cursor: pointer; }
+  .section { margin-bottom: 56px; }
+  .section-sm { margin-bottom: 36px; }
+
+  /* Hero */
+  .hero { margin-bottom: 32px; }
+  .hero-num { font-family: var(--font-serif); font-size: 80px; font-weight: 500; line-height: 0.95; letter-spacing: -1.5px; font-variant-numeric: tabular-nums; margin-bottom: 6px; }
+  .hero-caption { font-family: var(--font-serif); font-size: 16px; line-height: 1.4; margin: 0 0 16px; max-width: 480px; color: var(--text-primary); }
+  .hero-subline { font-size: 13px; color: var(--text-secondary); display: flex; gap: 24px; flex-wrap: wrap; }
+  .hero-subline strong { color: var(--text-primary); font-weight: 500; }
+
+  /* Time saved card */
+  .time-saved { background: var(--accent-light); padding: 20px 24px; border-radius: var(--radius-md); margin-bottom: 40px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .time-saved-num { font-family: var(--font-serif); font-size: 40px; font-weight: 500; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; flex-shrink: 0; }
+  .time-saved-label { font-family: var(--font-serif); font-size: 14px; line-height: 1.45; color: var(--text-primary); max-width: 460px; }
+  .time-saved-label em { font-style: italic; color: var(--text-secondary); font-size: 12px; display: block; margin-top: 4px; }
+
+  /* Tracxn agent activity — richer metrics, horizontal funnels */
+  .agent-block { background: var(--bg-secondary); border-radius: var(--radius-md); border-left: 2px solid var(--accent); padding: 22px 24px; margin-bottom: 16px; }
+  .agent-row-label { font-size: 11px; color: var(--text-secondary); margin-bottom: 6px; }
+  .agent-row-label strong { color: var(--text-primary); font-weight: 500; }
+  .agent-row-filter { font-size: 11px; color: var(--text-tertiary); font-style: italic; margin-bottom: 14px; }
+  .agent-funnel { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-bottom: 8px; }
+  .agent-step { padding: 12px 8px; background: var(--bg-primary); border-radius: var(--radius-md); text-align: center; }
+  .agent-step.primary { background: var(--accent-light); }
+  .agent-step-num { font-family: var(--font-serif); font-size: 26px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+  .agent-step.primary .agent-step-num { color: var(--accent); }
+  .agent-step-label { font-size: 10px; color: var(--text-secondary); margin-top: 5px; line-height: 1.3; }
+  .agent-step-pct { font-size: 10px; color: var(--accent); font-style: italic; margin-top: 3px; font-family: var(--font-serif); }
+  .agent-divider { height: 0.5px; background: var(--border); margin: 18px 0; }
+  .agent-speed { font-family: var(--font-serif); font-size: 12px; color: var(--text-secondary); font-style: italic; margin-top: 14px; }
+  .agent-speed strong { color: var(--text-primary); font-weight: 500; font-style: normal; }
+
+  /* Active pipeline forecast */
+  .forecast-block { background: var(--bg-secondary); padding: 22px 24px; border-radius: var(--radius-md); border-left: 2px solid var(--accent); margin-bottom: 32px; }
+  .forecast-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+  .forecast-big { display: flex; align-items: baseline; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+  .forecast-big-num { font-family: var(--font-serif); font-size: 34px; font-weight: 500; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .forecast-big-label { font-family: var(--font-serif); font-size: 14px; color: var(--text-primary); }
+  .forecast-method { font-size: 12px; color: var(--text-secondary); line-height: 1.55; max-width: 580px; margin-bottom: 14px; }
+  .forecast-stages { display: grid; grid-template-columns: 1fr 70px 110px; gap: 8px; }
+  .forecast-stage-head { font-size: 10px; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.5px; padding: 6px 0; border-bottom: 0.5px solid var(--border); }
+  .forecast-stage-row { padding: 8px 0; font-size: 12px; border-bottom: 0.5px solid var(--border); display: contents; }
+  .forecast-stage-name { font-size: 12px; padding: 8px 0; }
+  .forecast-stage-cell { font-size: 12px; padding: 8px 0; text-align: right; font-variant-numeric: tabular-nums; }
+  .forecast-stage-cell.accent { color: var(--accent); font-weight: 500; }
+
+  /* Re-engagement queue (USP) */
+  .reengagement-block { background: var(--bg-secondary); padding: 24px 26px; border-radius: var(--radius-md); border-left: 2px solid var(--accent); margin-bottom: 40px; }
+  .reengagement-block .kicker { color: var(--accent); margin-bottom: 12px; }
+  .reengagement-desc { font-family: var(--font-serif); font-size: 14px; line-height: 1.55; color: var(--text-primary); margin: 0 0 16px; max-width: 580px; }
+  .queue-row { display: grid; grid-template-columns: 1fr 110px; gap: 16px; padding: 11px 0; border-bottom: 0.5px solid var(--border); align-items: baseline; }
+  .queue-row:last-child { border-bottom: none; }
+  .queue-co { font-size: 12px; line-height: 1.45; }
+  .queue-co strong { font-weight: 500; }
+  .queue-co em { font-style: italic; color: var(--text-secondary); }
+  .queue-when { font-family: var(--font-serif); font-size: 11px; font-style: italic; color: var(--accent); text-align: right; }
+
+  /* Investment funnel (compact) */
+  .funnel-compact { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .funnel-step { background: var(--bg-secondary); padding: 14px 12px; border-radius: var(--radius-md); border-top: 2px solid var(--accent-mid); text-align: center; }
+  .funnel-step.cool { border-top-color: #B5D4F4; }
+  .funnel-step.warm { border-top-color: #FAC775; }
+  .funnel-step.win { border-top-color: #97C459; }
+  .funnel-step-label { font-size: 10px; color: var(--text-secondary); margin-bottom: 6px; line-height: 1.3; }
+  .funnel-step-num { font-family: var(--font-serif); font-size: 26px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+
+  /* Velocity */
+  .velocity { background: var(--bg-secondary); padding: 18px 22px; border-radius: var(--radius-md); }
+  .vel-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .vel-stat { padding-right: 14px; }
+  .vel-stat:not(:first-child) { padding-left: 14px; border-left: 0.5px solid var(--border); }
+  .vel-num { font-family: var(--font-serif); font-size: 22px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+  .vel-label { font-size: 10px; color: var(--text-secondary); margin-top: 5px; line-height: 1.3; }
+
+  /* Insights */
+  .insight { padding: 14px 0; border-bottom: 0.5px solid var(--border); display: grid; grid-template-columns: 28px 1fr; gap: 16px; align-items: baseline; }
+  .insight:last-child { border-bottom: none; }
+  .insight-num { font-family: var(--font-serif); font-size: 13px; color: var(--text-tertiary); font-style: italic; }
+  .insight-text { font-family: var(--font-serif); font-size: 16px; line-height: 1.5; }
+  .insight-text strong { font-weight: 500; color: var(--accent); font-style: normal; }
+
+  /* Bars (sectors, LP activation) */
+  .bar-row { display: flex; align-items: center; gap: 12px; margin-bottom: 7px; font-size: 12px; }
+  .bar-name { width: 140px; color: var(--text-secondary); flex-shrink: 0; font-size: 11px; }
+  .bar-bg { flex: 1; height: 7px; background: var(--bg-secondary); border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--accent-mid); border-radius: 4px; }
+  .bar-count { width: 42px; text-align: right; font-weight: 500; font-size: 11px; font-variant-numeric: tabular-nums; }
+
+  /* Reasoning card */
+  .reasoning-card { background: var(--bg-secondary); padding: 18px 20px; border-radius: var(--radius-lg); margin-bottom: 40px; }
+  .reasoning-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px; }
+  .reasoning-title { font-size: 14px; font-weight: 500; margin: 0; }
+  .reasoning-meta { font-size: 11px; color: var(--text-secondary); }
+  .reasoning-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 14px; }
+  .score-block h4 { font-size: 10px; font-weight: 500; color: var(--text-secondary); margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .score-row { display: flex; justify-content: space-between; padding: 4px 0; font-size: 11px; }
+  .score-name { color: var(--text-primary); }
+  .score-val { font-weight: 500; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .score-val.low { color: var(--text-tertiary); }
+  .reasoning-pattern { background: var(--bg-primary); padding: 12px 14px; border-radius: var(--radius-md); font-size: 12px; color: var(--text-secondary); line-height: 1.55; font-style: italic; }
+  .reasoning-pattern strong { color: var(--text-primary); font-weight: 500; font-style: normal; }
+
+  /* Activity timeline */
+  .act-row { display: grid; grid-template-columns: 100px 1fr; gap: 18px; padding: 11px 0; border-bottom: 0.5px solid var(--border); align-items: baseline; }
+  .act-row:last-child { border-bottom: none; }
+  .act-time { font-family: var(--font-mono); font-size: 10px; color: var(--text-tertiary); letter-spacing: 0.3px; }
+  .act-text { font-size: 12px; line-height: 1.45; }
+  .act-text strong { font-weight: 500; }
+  .act-text em { font-style: italic; color: var(--text-secondary); }
+
+  /* Moat block */
+  .moat { padding: 28px; background: var(--bg-secondary); border-left: 2px solid var(--accent); margin-bottom: 40px; }
+  .moat-head { font-family: var(--font-serif); font-size: 20px; font-weight: 500; line-height: 1.3; margin: 0 0 10px; max-width: 540px; }
+  .moat-sub { font-size: 12px; line-height: 1.6; color: var(--text-secondary); margin: 0 0 20px; max-width: 540px; }
+  .moat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
+  .moat-stat { padding-right: 14px; }
+  .moat-stat:not(:first-child) { padding-left: 14px; border-left: 0.5px solid var(--border); }
+  .moat-num { font-family: var(--font-serif); font-size: 28px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+  .moat-label { font-size: 10px; color: var(--text-secondary); margin-top: 5px; line-height: 1.3; }
+
+  /* Active pipeline stage cards */
+  .stages { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 40px; }
+  .stage-cell { background: var(--bg-secondary); padding: 14px 12px; border-radius: var(--radius-md); border-top: 2px solid var(--accent-mid); }
+  .stage-cell.cool { border-top-color: #B5D4F4; }
+  .stage-cell.warm { border-top-color: #FAC775; }
+  .stage-cell.win { border-top-color: #97C459; }
+  .stage-name { font-size: 10px; color: var(--text-secondary); margin-bottom: 6px; letter-spacing: 0.3px; line-height: 1.3; }
+  .stage-num { font-family: var(--font-serif); font-size: 28px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stage-val { font-size: 11px; color: var(--text-secondary); margin-top: 6px; }
+  .stage-val strong { color: var(--text-primary); font-weight: 500; }
+
+  .stage-section { margin-bottom: 28px; }
+  .stage-section-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 0.5px solid var(--border); }
+  .stage-section-name { font-family: var(--font-serif); font-size: 18px; font-weight: 500; line-height: 1; }
+  .stage-section-count { font-size: 11px; color: var(--text-tertiary); font-style: italic; font-family: var(--font-serif); }
+  .deal-row { display: grid; grid-template-columns: 1.4fr 55px 78px 70px 1.3fr; gap: 12px; padding: 10px 0; border-bottom: 0.5px solid var(--border); font-size: 12px; align-items: baseline; }
+  .deal-row:last-child { border-bottom: none; }
+  .deal-row-head { font-size: 10px; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.5px; padding: 6px 0; border-bottom: 0.5px solid var(--border); }
+  .deal-co { font-weight: 500; }
+  .deal-meta { color: var(--text-secondary); font-size: 10px; margin-top: 2px; font-weight: 400; }
+  .deal-days { color: var(--text-secondary); text-align: right; font-variant-numeric: tabular-nums; font-size: 11px; }
+  .deal-engagement { color: var(--text-secondary); text-align: right; font-size: 11px; font-style: italic; }
+  .deal-val { color: var(--accent); text-align: right; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .deal-action { color: var(--text-secondary); font-style: italic; font-size: 11px; }
+  .deal-action strong { color: var(--text-primary); font-weight: 500; font-style: normal; }
+
+  /* Agent tab */
+  .hero-thesis { font-family: var(--font-serif); font-size: 22px; font-weight: 500; line-height: 1.45; margin: 0 0 20px; max-width: 560px; }
+  .hero-thesis em { color: var(--accent); font-style: normal; }
+  .lead { font-family: var(--font-serif); font-size: 14px; line-height: 1.6; color: var(--text-secondary); margin: 0 0 48px; max-width: 540px; font-style: italic; }
+  .gate { background: var(--bg-secondary); padding: 22px 24px; border-radius: var(--radius-md); border-left: 2px solid var(--accent); margin-bottom: 48px; }
+  .gate-rule { font-family: var(--font-serif); font-size: 18px; font-weight: 500; margin: 0 0 10px; }
+  .gate-rule code { font-family: var(--font-mono); font-size: 14px; color: var(--accent); background: var(--bg-primary); padding: 2px 6px; border-radius: 3px; }
+  .gate-why { font-size: 13px; color: var(--text-secondary); line-height: 1.6; margin: 0; max-width: 520px; }
+  .pat-row { display: grid; grid-template-columns: 30px 1fr; gap: 14px; padding: 12px 0; border-bottom: 0.5px solid var(--border); align-items: baseline; }
+  .pat-row:last-child { border-bottom: none; }
+  .pat-num { font-family: var(--font-serif); font-size: 13px; color: var(--text-tertiary); font-style: italic; }
+  .pat-name { font-size: 13px; font-weight: 500; margin-bottom: 4px; }
+  .pat-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.5; }
+  .pat-desc strong { color: var(--text-primary); font-weight: 500; }
+  .voice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 48px; }
+  .voice-card { background: var(--bg-secondary); padding: 18px; border-radius: var(--radius-md); }
+  .voice-head { font-size: 11px; color: var(--text-secondary); margin-bottom: 12px; letter-spacing: 0.3px; }
+  .voice-head strong { color: var(--text-primary); font-weight: 500; }
+  .voice-body { font-size: 11px; line-height: 1.55; }
+  .voice-body strong { font-weight: 500; }
+  .voice-body em { font-style: italic; color: var(--text-secondary); }
+  .lp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin-bottom: 48px; }
+  .lp-card { padding: 10px 0; border-bottom: 0.5px solid var(--border); }
+  .lp-card-name { font-size: 12px; font-weight: 500; }
+  .lp-card-desc { font-size: 11px; color: var(--text-secondary); margin-top: 3px; line-height: 1.45; }
+
+  /* Directory tab — source chips + tables */
+  .search-bar { width: 100%; height: 44px; margin-bottom: 18px; font-size: 14px; padding: 0 16px; border: 1px solid var(--border); border-radius: var(--radius-md); font-family: inherit; }
+  .search-bar:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: var(--accent); }
+  .stats-row { display: flex; gap: 28px; font-size: 12px; color: var(--text-secondary); margin-bottom: 28px; flex-wrap: wrap; }
+  .stats-row strong { color: var(--text-primary); font-weight: 500; }
+
+  /* Source chips (clickable filter boxes) */
+  .source-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .source-chip { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 14px; cursor: pointer; transition: background 0.15s, transform 0.1s; min-width: 92px; border: 0.5px solid transparent; }
+  .source-chip:hover { background: var(--accent-light); }
+  .source-chip.active { background: var(--accent-light); border-color: #5DCAA5; }
+  .source-chip-name { font-size: 11px; color: var(--text-secondary); margin-bottom: 3px; letter-spacing: 0.2px; }
+  .source-chip.active .source-chip-name { color: var(--accent); font-weight: 500; }
+  .source-chip-count { font-family: var(--font-serif); font-size: 20px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+  .source-chip.active .source-chip-count { color: var(--accent); }
+
+  /* Channels to connect (dashed dormant chips) */
+  .channels-connect { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+  .channel-add { background: var(--bg-tertiary); border: 0.5px dashed var(--border); padding: 10px 14px; border-radius: var(--radius-md); min-width: 92px; cursor: not-allowed; opacity: 0.85; }
+  .channel-add-name { font-size: 11px; color: var(--text-tertiary); margin-bottom: 3px; }
+  .channel-add-action { font-size: 13px; color: var(--accent); font-weight: 500; }
+  .channel-add-propose { background: var(--bg-tertiary); border: 0.5px dashed var(--accent); padding: 10px 14px; border-radius: var(--radius-md); min-width: 92px; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+  .channel-add-propose-text { font-size: 12px; color: var(--accent); font-weight: 500; }
+
+  .toggle { display: inline-flex; background: var(--bg-secondary); border-radius: var(--radius-md); padding: 3px; margin-bottom: 14px; }
+  .toggle-opt { padding: 6px 14px; font-size: 12px; color: var(--text-secondary); border-radius: 5px; cursor: pointer; }
+  .toggle-opt.active { background: var(--bg-primary); color: var(--text-primary); font-weight: 500; }
+
+  .filters { display: flex; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; align-items: center; }
+  .filter-group { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .filter-label { font-size: 10px; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.5px; margin-right: 4px; }
+  .chip { font-size: 11px; padding: 4px 10px; border-radius: 12px; background: transparent; border: 0.5px solid var(--border); color: var(--text-secondary); cursor: pointer; }
+  .chip.active { background: var(--accent-light); color: var(--accent); border-color: #5DCAA5; }
+  .chip-sep { padding: 0 6px; color: var(--text-tertiary); }
+
+  table { width: 100%; font-size: 12px; border-collapse: collapse; table-layout: fixed; }
+  th { text-align: left; font-weight: 500; color: var(--text-tertiary); font-size: 10px; padding: 10px 6px; border-bottom: 0.5px solid var(--border); text-transform: uppercase; letter-spacing: 0.5px; }
+  td { padding: 11px 6px; border-bottom: 0.5px solid var(--border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  .co-name { font-weight: 500; font-size: 13px; }
+  .co-founder { color: var(--text-secondary); font-size: 10px; margin-top: 2px; }
+  .source-cell { font-size: 10px; color: var(--text-secondary); }
+
+  .badge { font-size: 10px; padding: 2px 7px; border-radius: 3px; font-weight: 500; display: inline-block; white-space: nowrap; }
+  .b-emaildrafted { background: #E6F1FB; color: #185FA5; }
+  .b-emailsent { background: #E1F5EE; color: #0F6E56; }
+  .b-response { background: #EEEDFE; color: #534AB7; }
+  .b-introcall { background: #EEEDFE; color: #26215C; }
+  .b-duediligence { background: #FAEEDA; color: #854F0B; }
+  .b-mediastrategy { background: #FAEEDA; color: #854F0B; }
+  .b-icscheduled { background: #EEEDFE; color: #26215C; }
+  .b-legalnegotiations { background: #FBE0E0; color: #791F1F; }
+  .b-portfoliocompany { background: #DCE7C4; color: #2C4D00; }
+  .b-strong { background: #EAF3DE; color: #3B6D11; }
+  .b-watch { background: #FAEEDA; color: #854F0B; }
+  .b-pending { background: #F1EFE8; color: #5F5E5A; }
+  .b-inactive { background: #F1EFE8; color: #888780; }
+
+  /* Responsive */
+  @media (max-width: 720px) {
+    .container { padding: 24px 20px; }
+    .hero-num { font-size: 56px; }
+    .agent-activity { grid-template-columns: 1fr; }
+    .stages { grid-template-columns: repeat(2, 1fr); }
+    .funnel-compact { grid-template-columns: repeat(2, 1fr); }
+    .voice-grid { grid-template-columns: 1fr; }
+    .lp-grid { grid-template-columns: 1fr; }
+    .moat-grid { grid-template-columns: repeat(2, 1fr); }
+    .reasoning-grid { grid-template-columns: 1fr; }
+    .vel-grid { grid-template-columns: repeat(2, 1fr); }
+    .vel-stat { border-left: none !important; padding-left: 0 !important; padding-bottom: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div id="auth-gate" class="auth-gate">
+  <div class="auth-card">
+    <div class="auth-mark"></div>
+    <div class="auth-org">Mercurius Media Capital</div>
+    <div class="auth-title">Sourcing Intelligence</div>
+    <form id="auth-form">
+      <input type="password" id="auth-input" class="auth-input" placeholder="Enter password" autocomplete="off" autofocus />
+      <button type="submit" class="auth-btn">Enter</button>
+      <div id="auth-error" class="auth-error" style="display: none;">Incorrect password</div>
+    </form>
+  </div>
+</div>
+
+<div id="dashboard" style="display: none;">
+  <div class="container">
+    <div class="masthead">
+      <div class="masthead-l">
+        <div class="masthead-mark"></div>
+        <div class="masthead-text">
+          <div class="masthead-org">Mercurius Media Capital</div>
+          <div class="masthead-title">Sourcing Intelligence</div>
+        </div>
+      </div>
+      <div class="masthead-r">
+        <div class="masthead-issue" id="masthead-issue"></div>
+        <div class="masthead-live"><span class="live-dot"></span><span id="masthead-live-text"></span></div>
+      </div>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="tab-content active" id="tab-brief"></div>
+    <div class="tab-content" id="tab-active"></div>
+    <div class="tab-content" id="tab-agent"></div>
+    <div class="tab-content" id="tab-directory"></div>
+  </div>
+</div>
+
+<script>
+const DASHBOARD_PASSWORD = 'mmc2026';
+let DATA = null;
+
+document.getElementById('auth-form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const input = document.getElementById('auth-input').value;
+  if (input === DASHBOARD_PASSWORD) {
+    sessionStorage.setItem('mmc-auth', 'ok');
+    showDashboard();
+  } else {
+    document.getElementById('auth-error').style.display = 'block';
+    document.getElementById('auth-input').value = '';
+  }
+});
+
+function showDashboard() {
+  document.getElementById('auth-gate').style.display = 'none';
+  document.getElementById('dashboard').style.display = 'block';
+  loadData();
+}
+
+if (sessionStorage.getItem('mmc-auth') === 'ok') {
+  showDashboard();
+}
+
+async function loadData() {
+  try {
+    const res = await fetch('data/data.json');
+    DATA = await res.json();
+    renderAll();
+  } catch (e) {
+    document.querySelector('.container').innerHTML = `<p style="font-family: var(--font-serif); font-size: 18px; padding: 40px 0;">Data could not load. If you're viewing this locally, run <code style="font-family: var(--font-mono); background: var(--bg-secondary); padding: 2px 6px; border-radius: 3px;">python3 -m http.server 8080</code> from the dashboard folder and open <a href="http://localhost:8080" style="color: var(--accent);">http://localhost:8080</a>.</p>`;
+  }
+}
+
+function fmt(n) { return (n || 0).toLocaleString('en-US'); }
+function fmtMoney(n) {
+  if (!n) return '—';
+  if (n >= 1000000) return '$' + (n / 1000000).toFixed(1).replace('.0', '') + 'M';
+  if (n >= 1000) return '$' + (n / 1000).toFixed(0) + 'K';
+  return '$' + n;
+}
+function fmtDealSize(n) {
+  if (n === null || n === undefined) return '—';
+  return '$' + n.toFixed(n < 1 ? 1 : (n % 1 === 0 ? 0 : 1)) + 'M';
+}
+
+function renderAll() {
+  renderMasthead();
+  renderTabs();
+  renderBrief();
+  renderActivePipeline();
+  renderAgent();
+  renderDirectory();
+}
+
+function renderMasthead() {
+  const m = DATA.meta;
+  document.getElementById('masthead-issue').textContent = `Issue ${m.issue_number} · ${m.week_label}`;
+  document.getElementById('masthead-live-text').textContent = m.agent_status;
+}
+
+function renderTabs() {
+  const tabs = [
+    { id: 'brief', label: 'Brief' },
+    { id: 'active', label: 'Active pipeline', count: DATA.kpis.active_deals },
+    { id: 'agent', label: 'The agent' },
+    { id: 'directory', label: 'Directory', count: DATA.kpis.total_sourced },
+  ];
+  const html = tabs.map(t => `<div class="tab ${t.id === 'brief' ? 'active' : ''}" data-tab="${t.id}">${t.label}${t.count !== undefined ? `<span class="tab-count">${t.count}</span>` : ''}</div>`).join('');
+  document.getElementById('tabs').innerHTML = html;
+  document.querySelectorAll('.tab').forEach(el => {
+    el.addEventListener('click', () => switchTab(el.dataset.tab));
+  });
+}
+
+function switchTab(id) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === id));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.toggle('active', c.id === 'tab-' + id));
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderBrief() {
+  const k = DATA.kpis;
+  const agent = DATA.agent_activity || {};
+  const inv = DATA.investment_funnel;
+  const invStages = { intro_call: 'Intro call', media_planning_dd: 'Media / DD', ic_scheduled: 'IC scheduled', legal_negotiations: 'Legal neg.', closed: 'Portfolio' };
+
+  // Agent activity helpers
+  const tw = agent.this_week || {};
+  const yt = agent.ytd || {};
+  const at = agent.all_time || {};
+  const speed = agent.speed || { agent_minutes_per_company: 5, manual_hours_per_company: 2 };
+
+  function pct(num, denom) {
+    if (!denom || !num) return '—';
+    return Math.round((num / denom) * 100) + '%';
+  }
+  function pctOfSourced(num, sourced) {
+    if (!sourced || num === null || num === undefined) return '—';
+    if (!num) return '0%';
+    return Math.round((num / sourced) * 100) + '%';
+  }
+
+  let html = `
+    <div class="hero">
+      <div class="hero-num">${fmt(k.total_sourced)}</div>
+      <p class="hero-caption">companies sourced into MMC's pipeline across all channels, all quarters.</p>
+      <div class="hero-subline">
+        <span><strong>${k.closed_lifetime || 19}</strong> closed since inception</span>
+        <span><strong>${k.closed_ytd}</strong> closed YTD</span>
+        <span><strong>${fmtMoney(k.capital_deployed_lifetime)}</strong> deployed</span>
+        <span><strong>${k.active_deals}</strong> active deals</span>
+      </div>
+    </div>
+
+    <div class="time-saved">
+      <div class="time-saved-num">~${k.time_saved_hrs}<span style="font-size: 22px;">hrs</span></div>
+      <div class="time-saved-label">saved on the <strong>${k.tracxn_sourced_total || 96} companies the Tracxn agent surfaced.</strong> The agent does in ${speed.agent_minutes_per_company} minutes what previously took ${speed.manual_hours_per_company} hours per company.</div>
+    </div>
+
+    <div class="section">
+      <div class="kicker"><span class="kicker-accent">Tracxn agent · activity</span><span class="kicker-link" onclick="switchTab('agent')">how the agent thinks →</span></div>
+
+      <div class="agent-block">
+        <div class="agent-row-label"><strong>This week's batch</strong> · ${tw.label_date || 'May 13, 2026'}</div>
+        <div class="agent-row-filter">Filter: ${tw.filter || 'femtech · Seed and beyond · raised > $10M'}</div>
+        <div class="agent-funnel">
+          <div class="agent-step primary">
+            <div class="agent-step-num">${tw.sourced || 50}</div>
+            <div class="agent-step-label">sourced</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${tw.strong || 11}</div>
+            <div class="agent-step-label">Strong</div>
+            <div class="agent-step-pct">${pctOfSourced(tw.strong, tw.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${tw.watch || 21}</div>
+            <div class="agent-step-label">Watch</div>
+            <div class="agent-step-pct">${pctOfSourced(tw.watch, tw.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${tw.drafted || 8}</div>
+            <div class="agent-step-label">drafted</div>
+            <div class="agent-step-pct">${pctOfSourced(tw.drafted, tw.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${tw.sent || 5}</div>
+            <div class="agent-step-label">sent</div>
+            <div class="agent-step-pct">${pctOfSourced(tw.sent, tw.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${tw.responses || 1}</div>
+            <div class="agent-step-label">replied</div>
+            <div class="agent-step-pct">${pctOfSourced(tw.responses, tw.sourced)}</div>
+          </div>
+        </div>
+
+        <div class="agent-divider"></div>
+
+        <div class="agent-row-label"><strong>YTD · aggregate</strong> · ${at.first_run || 'first run May 2026'}</div>
+        <div class="agent-funnel">
+          <div class="agent-step primary">
+            <div class="agent-step-num">${yt.sourced || 96}</div>
+            <div class="agent-step-label">sourced</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${yt.strong || 24}</div>
+            <div class="agent-step-label">Strong</div>
+            <div class="agent-step-pct">${pctOfSourced(yt.strong, yt.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${yt.watch || 42}</div>
+            <div class="agent-step-label">Watch</div>
+            <div class="agent-step-pct">${pctOfSourced(yt.watch, yt.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${yt.drafted || 18}</div>
+            <div class="agent-step-label">drafted</div>
+            <div class="agent-step-pct">${pctOfSourced(yt.drafted, yt.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${yt.sent || 12}</div>
+            <div class="agent-step-label">sent</div>
+            <div class="agent-step-pct">${pctOfSourced(yt.sent, yt.sourced)}</div>
+          </div>
+          <div class="agent-step">
+            <div class="agent-step-num">${yt.responses || 3}</div>
+            <div class="agent-step-label">replied</div>
+            <div class="agent-step-pct">${pctOfSourced(yt.responses, yt.sourced)}</div>
+          </div>
+        </div>
+
+        <p class="agent-speed">Agent sources at <strong>~${speed.agent_minutes_per_company} min per company</strong> · manual baseline: <strong>${speed.manual_hours_per_company} hrs per company</strong>. All percentages above are % of <em>sourced</em>.</p>
+      </div>
+    </div>
+
+    <div class="reengagement-block">
+      <div class="kicker">Re-engagement triggers</div>
+      <p class="reengagement-desc">The agent parses founder responses in Outlook, classifies the rejection reason — <em>wrong stage, timing, partner gap, pre-PMF, lost to competitor</em> — and sets the right re-engagement trigger. When the timing matches (a new round, a fresh LP onboarding, a 6-month follow-up), the agent re-drafts and lands the email back in Outlook drafts.</p>
+      ${DATA.reengagement_queue.map(q => `
+        <div class="queue-row">
+          <div class="queue-co"><strong>${q.company}</strong> · ${q.reason} <em>· ${q.trigger}</em></div>
+          <div class="queue-when">${q.when}</div>
+        </div>
+      `).join('')}
+    </div>
+
+    <div class="section">
+      <div class="kicker">Velocity · from real deal dates</div>
+      <div class="velocity">
+        <div class="vel-grid">
+          <div class="vel-stat"><div class="vel-num">${k.avg_days_to_close}d</div><div class="vel-label">avg intro → close</div></div>
+          <div class="vel-stat"><div class="vel-num">${k.median_days_to_close}d</div><div class="vel-label">median intro → close</div></div>
+          <div class="vel-stat"><div class="vel-num">$2.1M</div><div class="vel-label">avg deal size</div></div>
+          <div class="vel-stat"><div class="vel-num">59%</div><div class="vel-label">IC → close rate</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Universe coverage · sectors sourced</div>
+      ${DATA.sectors.map(s => {
+        const max = Math.max(...DATA.sectors.map(x => x.count));
+        return `
+          <div class="bar-row">
+            <span class="bar-name">${s.name}</span>
+            <div class="bar-bg"><div class="bar-fill" style="width: ${(s.count / max) * 100}%;"></div></div>
+            <span class="bar-count">${s.count}</span>
+          </div>
+        `;
+      }).join('')}
+    </div>
+
+    <div class="section">
+      <div class="kicker">LP partner activation · how often each LP gets matched</div>
+      ${DATA.lp_activation.map(lp => `
+        <div class="bar-row">
+          <span class="bar-name">${lp.lp}</span>
+          <div class="bar-bg"><div class="bar-fill" style="width: ${lp.pct}%;"></div></div>
+          <span class="bar-count">${lp.count}</span>
+        </div>
+      `).join('')}
+    </div>
+
+    <div class="section">
+      <div class="kicker">This week's activity</div>
+      ${DATA.activity.map(a => `
+        <div class="act-row">
+          <div class="act-time">${a.time}</div>
+          <div class="act-text">${a.text}</div>
+        </div>
+      `).join('')}
+    </div>
+
+  `;
+  document.getElementById('tab-brief').innerHTML = html;
+}
+
+function renderActivePipeline() {
+  const ap = DATA.active_pipeline;
+  const k = DATA.kpis;
+  const fc = DATA.pipeline_forecast || {};
+
+  const stageMeta = [
+    { key: 'intro_call', label: 'Intro call', class: '' },
+    { key: 'media_planning_dd', label: 'Media planning / DD', class: 'cool' },
+    { key: 'ic_scheduled', label: 'IC scheduled', class: 'cool' },
+    { key: 'legal_negotiations', label: 'Legal negotiations', class: 'warm' },
+    { key: 'closed', label: 'Portfolio · all-time', class: 'win' },
+  ];
+
+  const stageValue = (key) => (ap[key] || []).reduce((a, b) => a + (b.deal_size || 0), 0);
+
+  let html = `
+    <div class="hero">
+      <div class="hero-num">${k.active_deals}</div>
+      <p class="hero-caption">deals in motion across MMC's four stages. <strong>${fmtMoney(k.active_deal_value)}</strong> in active deal value.</p>
+      <div class="hero-subline">
+        <span><strong>${k.closed_lifetime || 19}</strong> portfolio companies</span>
+        <span><strong>${k.closed_ytd}</strong> closed YTD</span>
+        <span><strong>${fmtMoney(k.capital_deployed_lifetime)}</strong> deployed lifetime</span>
+        <span><strong>${k.avg_days_to_close}d</strong> avg cycle</span>
+      </div>
+    </div>
+
+    <div class="kicker">Stages</div>
+    <div class="stages">
+      ${stageMeta.map(s => {
+        const list = ap[s.key] || [];
+        const val = stageValue(s.key);
+        let valDisplay;
+        if (s.key === 'closed') {
+          valDisplay = `<strong>${fmtMoney(k.capital_deployed_lifetime)}</strong> deployed`;
+        } else if (list.length === 0) {
+          valDisplay = '<em>none right now</em>';
+        } else if (val > 0) {
+          valDisplay = `<strong>${fmtDealSize(val)}</strong> est`;
+        } else {
+          valDisplay = `${list.length} deal${list.length !== 1 ? 's' : ''}`;
+        }
+        const numDisplay = s.key === 'closed' ? (k.closed_lifetime || list.length) : list.length;
+        return `
+          <div class="stage-cell ${s.class}">
+            <div class="stage-name">${s.label}</div>
+            <div class="stage-num">${numDisplay}</div>
+            <div class="stage-val">${valDisplay}</div>
+          </div>
+        `;
+      }).join('')}
+    </div>
+
+    ${fc.next_90_days ? `
+      <div class="kicker">Forecast · next 90 days</div>
+      <div class="forecast-block">
+        <div class="forecast-big">
+          <div class="forecast-big-num">${fc.next_90_days.expected_closes}</div>
+          <div class="forecast-big-label">expected closes · <strong style="color: var(--accent);">${fmtMoney(fc.next_90_days.weighted_value_usd)}</strong> probability-weighted</div>
+        </div>
+        <p class="forecast-method">${fc.next_90_days.method}</p>
+        ${fc.by_stage_probability ? `
+          <div class="forecast-stages">
+            <div class="forecast-stage-head">Stage</div>
+            <div class="forecast-stage-head" style="text-align: right;">Deals</div>
+            <div class="forecast-stage-head" style="text-align: right;">Wgt. value</div>
+            ${fc.by_stage_probability.map(s => `
+              <div class="forecast-stage-name">${s.stage}</div>
+              <div class="forecast-stage-cell">${s.count}</div>
+              <div class="forecast-stage-cell accent">${fmtMoney(s.expected_value_usd)}</div>
+            `).join('')}
+          </div>
+        ` : ''}
+      </div>
+    ` : ''}
+
+    ${['legal_negotiations', 'ic_scheduled', 'media_planning_dd', 'intro_call', 'closed'].map(key => {
+      const list = ap[key] || [];
+      if (list.length === 0) return '';
+      const meta = stageMeta.find(s => s.key === key);
+      const total = list.reduce((a, b) => a + (b.deal_size || 0), 0);
+      const totalDisplay = total > 0 ? ` · ${fmtDealSize(total)}` : '';
+      return `
+        <div class="stage-section">
+          <div class="stage-section-head">
+            <div class="stage-section-name">${meta.label}</div>
+            <div class="stage-section-count">${list.length} deal${list.length !== 1 ? 's' : ''}${totalDisplay}</div>
+          </div>
+          <div class="deal-row deal-row-head">
+            <div>company</div>
+            <div style="text-align: right;">days</div>
+            <div style="text-align: right;">last engagement</div>
+            <div style="text-align: right;">deal $</div>
+            <div>next action</div>
+          </div>
+          ${list.map(d => `
+            <div class="deal-row">
+              <div>
+                <div class="deal-co">${d.company}</div>
+                <div class="deal-meta">${d.meta || ''}</div>
+              </div>
+              <div class="deal-days">${d.days_in_stage !== null && d.days_in_stage !== undefined ? (key === 'closed' ? 'invested' : d.days_in_stage + 'd') : (key === 'closed' ? 'invested' : '—')}</div>
+              <div class="deal-engagement">${d.last_engagement || '—'}</div>
+              <div class="deal-val">${fmtDealSize(d.deal_size)}</div>
+              <div class="deal-action">${d.action || ''}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }).join('')}
+  `;
+  document.getElementById('tab-active').innerHTML = html;
+}
+
+function renderAgent() {
+  let html = `
+    <p class="hero-thesis">The agent invests in <em>consumer-facing companies</em> at key growth stages — or B2B with consumer pull-through — where MMC's media network creates an <em>unfair activation advantage</em>.</p>
+    <p class="lead">Calibrated on six real MMC media-strategy decks, nineteen portfolio precedents, and ten LP partner profiles. The rubric is open-ended — new patterns get added every quarter as new portfolio investments inform it.</p>
+
+    <div class="section">
+      <div class="kicker">The dual-gate rubric</div>
+      <div class="gate">
+        <p class="gate-rule"><code>thesis ≥ 7</code> AND <code>≥ 2 LPs scoring ≥ 7</code></p>
+        <p class="gate-why">Both gates must clear. Strong thesis alone is hollow if the network doesn't activate — that's where media-for-equity becomes ad credit. The dual-gate is why ~23% of sourced companies pass through, not 70%. It enforces real network leverage on every recommendation.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Few of the patterns the agent has mapped</div>
+      ${DATA.patterns.map(p => `
+        <div class="pat-row">
+          <div class="pat-num">${p.num}.</div>
+          <div>
+            <div class="pat-name">${p.name}</div>
+            <div class="pat-desc">${p.desc}</div>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+
+    <div class="section">
+      <div class="kicker">Voice calibration · how the same locked structure flexes by sector</div>
+      <div class="voice-grid">
+        <div class="voice-card">
+          <div class="voice-head"><strong>Pattern B · medtech</strong> · Dermasensor</div>
+          <div class="voice-body">"I came across Dermasensor because PCP-screened diagnostic adoption is a trust category — clinician confidence depends on outcomes, patient adoption depends on visibility…<br/><br/>· <strong>point-of-care screens</strong> in 30K+ medical offices<br/>· <strong>premium streaming/CTV</strong> (A+E / Lifetime / HISTORY)<br/>· <strong>trusted local broadcast</strong> across 80+ U.S. markets<br/><br/><em>We've invested in companies like Eleos Life — where media helped build category trust and accelerate adoption.</em>"</div>
+        </div>
+        <div class="voice-card">
+          <div class="voice-head"><strong>Pattern A · sports</strong> · Crushyard</div>
+          <div class="voice-body">"<em>We've invested in companies like Loot Mogul (Sports Tech) and Shoot 360 (Experiential Sports) to help them scale nationally.</em><br/><br/>Given Crushyard's positioning at the intersection of competitive sports and consumer experiential…<br/><br/>· <strong>Sinclair Sports / Bally's RSNs + SWAC TV</strong> — NCAA + HBCU athlete reach<br/>· <strong>NCM Cinema</strong> — pre-show before sports films<br/>· <strong>Atmosphere TV</strong> — gyms, sports bars, training facilities"</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="kicker">LP voice · what each partner activates best</div>
+      <div class="lp-grid">
+        ${DATA.lp_voices.map(lp => `
+          <div class="lp-card">
+            <div class="lp-card-name">${lp.name}</div>
+            <div class="lp-card-desc">${lp.desc}</div>
+          </div>
+        `).join('')}
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="kicker">Reasoning drill-down · click any candidate in the directory for this view</div>
+      <div class="reasoning-card">
+        <div class="reasoning-head">
+          <div>
+            <h4 class="reasoning-title">${DATA.reasoning_sample.company} · ${DATA.reasoning_sample.sector} · ${DATA.reasoning_sample.raised}</h4>
+            <div class="reasoning-meta">${DATA.reasoning_sample.stage}</div>
+          </div>
+          <span class="badge b-strong">strong · passed dual-gate</span>
+        </div>
+        <div class="reasoning-grid">
+          <div class="score-block">
+            <h4>Thesis fit</h4>
+            ${DATA.reasoning_sample.thesis_scores.map(s => `
+              <div class="score-row"><span class="score-name">${s.name}</span><span class="score-val">${s.value}</span></div>
+            `).join('')}
+            <div class="score-row" style="border-top: 0.5px solid var(--border); padding-top: 6px; margin-top: 4px;"><span class="score-name"><strong>Overall</strong></span><span class="score-val"><strong>${DATA.reasoning_sample.thesis_overall}</strong></span></div>
+          </div>
+          <div class="score-block">
+            <h4>Partner fits</h4>
+            ${DATA.reasoning_sample.partner_scores.map(s => `
+              <div class="score-row"><span class="score-name">${s.name}</span><span class="score-val ${s.value < 6 ? 'low' : ''}">${s.value}</span></div>
+            `).join('')}
+          </div>
+        </div>
+        <div class="reasoning-pattern"><strong>Matched pattern:</strong> ${DATA.reasoning_sample.pattern}</div>
+      </div>
+    </div>
+
+    <div class="moat">
+      <div class="moat-head">Calibrated on MMC's own thinking — not generic AI heuristics.</div>
+      <p class="moat-sub">Every recommendation is grounded in the library below. Every score has a traceable source. Every reply and every pass-reason feeds back into the rubric.</p>
+      <div class="moat-grid">
+        <div class="moat-stat"><div class="moat-num">6</div><div class="moat-label">media-strategy decks parsed</div></div>
+        <div class="moat-stat"><div class="moat-num">${DATA.kpis.closed_lifetime || 19}</div><div class="moat-label">portfolio precedents</div></div>
+        <div class="moat-stat"><div class="moat-num">10</div><div class="moat-label">LP partners profiled</div></div>
+        <div class="moat-stat"><div class="moat-num">${DATA.patterns.length}+</div><div class="moat-label">patterns mapped so far</div></div>
+      </div>
+    </div>
+  `;
+  document.getElementById('tab-agent').innerHTML = html;
+}
+
+function renderDirectory() {
+  const rows = DATA.directory_sample || [];
+  const sources = DATA.sources || [];
+  const channelsToConnect = DATA.channels_to_connect || [];
+  const k = DATA.kpis;
+
+  // State
+  let activeSource = 'all';
+  let activeStatus = 'all';
+  let searchTerm = '';
+
+  // Canonical status taxonomy
+  const STATUSES = ['Email Drafted', 'Email Sent', 'Response', 'Intro Call', 'Due Diligence', 'Media Strategy', 'IC Scheduled', 'Legal Negotiations', 'Portfolio Company'];
+
+  function statusBadgeClass(status) {
+    if (!status) return 'b-pending';
+    const s = status.replace(/\s+/g, '').toLowerCase();
+    const map = {
+      'emaildrafted': 'b-emaildrafted',
+      'emailsent': 'b-emailsent',
+      'response': 'b-response',
+      'introcall': 'b-introcall',
+      'duediligence': 'b-duediligence',
+      'mediastrategy': 'b-mediastrategy',
+      'icscheduled': 'b-icscheduled',
+      'legalnegotiations': 'b-legalnegotiations',
+      'portfoliocompany': 'b-portfoliocompany',
+    };
+    return map[s] || 'b-pending';
+  }
+
+  function tierBadgeClass(tier) {
+    const l = (tier || '').toLowerCase();
+    if (l.includes('strong')) return 'b-strong';
+    if (l.includes('watch')) return 'b-watch';
+    if (l.includes('inactive') || l.includes('not')) return 'b-inactive';
+    return 'b-pending';
+  }
+
+  // Status is a progression — a row with status "Intro Call" has also passed through Email Sent and Response.
+  // So filtering by "Email Sent" should show every row whose status is Email Sent OR any later stage.
+  const STATUS_ORDER = ['Email Drafted', 'Email Sent', 'Response', 'Intro Call', 'Due Diligence', 'Media Strategy', 'IC Scheduled', 'Legal Negotiations', 'Portfolio Company'];
+
+  function render() {
+    const filtered = rows.filter(r => {
+      // Source filter — exact match after trim
+      if (activeSource !== 'all') {
+        const src = (r.source || '').trim();
+        if (src !== activeSource) return false;
+      }
+      // Status filter — cumulative (status reached OR any later stage matches)
+      if (activeStatus !== 'all') {
+        const rowIdx = STATUS_ORDER.indexOf(r.status);
+        const filterIdx = STATUS_ORDER.indexOf(activeStatus);
+        if (rowIdx === -1 || rowIdx < filterIdx) return false;
+      }
+      // Search
+      if (searchTerm) {
+        const hay = [r.company, r.founder, r.sector, r.source, r.status, r.stage].join(' ').toLowerCase();
+        if (!hay.includes(searchTerm.toLowerCase())) return false;
+      }
+      return true;
+    });
+
+    document.getElementById('dir-table-body').innerHTML = filtered.length ? filtered.map(r => `
+      <tr>
+        <td><div class="co-name">${r.company || '—'}</div><div class="co-founder">${r.founder || '—'}</div></td>
+        <td>${r.sector || '—'}</td>
+        <td><span class="badge ${tierBadgeClass(r.tier)}">${r.tier || 'pending'}</span></td>
+        <td><span class="badge ${statusBadgeClass(r.status)}">${r.status || '—'}</span></td>
+        <td class="source-cell">${r.source || '—'}</td>
+        <td>${r.sourced || '—'}</td>
+      </tr>
+    `).join('') : `<tr><td colspan="6" style="text-align: center; color: var(--text-tertiary); padding: 32px;">No matches.</td></tr>`;
+    document.getElementById('dir-result-count').textContent = filtered.length;
+  }
+
+  // Compute source counts from actual directory_sample rows (so chip counts always match filtered results)
+  const srcCounts = {};
+  rows.forEach(r => {
+    const src = (r.source || '—').trim();
+    srcCounts[src] = (srcCounts[src] || 0) + 1;
+  });
+  // Build source chips (top — primary filter), sorted by count descending
+  const allSourcesCount = rows.length;
+  // Get all unique sources from directory_sample, sorted by count
+  const directorySources = Object.entries(srcCounts)
+    .filter(([name]) => name && name !== '—')
+    .sort((a, b) => b[1] - a[1])
+    .map(([name, count]) => ({ name, count }));
+  const sourceChipsHtml = `
+    <div class="source-chip active" data-source="all">
+      <div class="source-chip-name">all</div>
+      <div class="source-chip-count">${allSourcesCount}</div>
+    </div>
+    ${directorySources.map(s => `
+      <div class="source-chip" data-source="${s.name}">
+        <div class="source-chip-name">${s.name}</div>
+        <div class="source-chip-count">${s.count}</div>
+      </div>
+    `).join('')}
+  `;
+
+  const channelsConnectHtml = channelsToConnect.map(c => `
+    <div class="channel-add" title="${c.purpose}">
+      <div class="channel-add-name">${c.name}</div>
+      <div class="channel-add-action">+ connect</div>
+    </div>
+  `).join('') + `
+    <div class="channel-add-propose">
+      <span class="channel-add-propose-text">+ propose a new source</span>
+    </div>
+  `;
+
+  document.getElementById('tab-directory').innerHTML = `
+    <div class="hero">
+      <div class="hero-num">${k.total_sourced}</div>
+      <p class="hero-caption">companies in MMC's universe — searchable by company, founder, sector, source, or status.</p>
+      <div class="hero-subline">
+        <span><strong>${sources.length}</strong> live channels</span>
+        <span><strong>${channelsToConnect.length}</strong> to connect</span>
+        <span><strong>${k.closed_lifetime || 19}</strong> portfolio</span>
+        <span><strong id="dir-result-count">${rows.length}</strong> shown below</span>
+      </div>
+    </div>
+
+    <input class="search-bar" id="dir-search" type="text" placeholder="Search company, founder, sector, status…" />
+
+    <div class="kicker">Sources · click to filter</div>
+    <div class="source-chips" id="source-chips">${sourceChipsHtml}</div>
+
+    <div class="kicker">Channels to connect · auto-scored on the same rubric when live</div>
+    <div class="channels-connect">${channelsConnectHtml}</div>
+
+    <div class="kicker">Status filter</div>
+    <div class="filters">
+      <span class="chip active" data-status="all">all</span>
+      ${STATUSES.map(s => `<span class="chip" data-status="${s}">${s.toLowerCase()}</span>`).join('')}
+    </div>
+
+    <table>
+      <colgroup><col style="width: 24%;"><col style="width: 15%;"><col style="width: 11%;"><col style="width: 16%;"><col style="width: 18%;"><col style="width: 12%;"></colgroup>
+      <thead>
+        <tr><th>company</th><th>sector</th><th>tier</th><th>status</th><th>source</th><th>sourced</th></tr>
+      </thead>
+      <tbody id="dir-table-body"></tbody>
+    </table>
+  `;
+
+  // Wire up handlers
+  document.getElementById('dir-search').addEventListener('input', (e) => {
+    searchTerm = e.target.value;
+    render();
+  });
+  document.querySelectorAll('#tab-directory .source-chip').forEach(c => {
+    c.addEventListener('click', () => {
+      document.querySelectorAll('#tab-directory .source-chip').forEach(x => x.classList.remove('active'));
+      c.classList.add('active');
+      activeSource = c.dataset.source;
+      render();
+    });
+  });
+  document.querySelectorAll('#tab-directory .chip[data-status]').forEach(c => {
+    c.addEventListener('click', () => {
+      document.querySelectorAll('#tab-directory .chip[data-status]').forEach(x => x.classList.remove('active'));
+      c.classList.add('active');
+      activeStatus = c.dataset.status;
+      render();
+    });
+  });
+
+  render();
+}
+</script>
+
+</body>
+</html>

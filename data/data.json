@@ -1,0 +1,3734 @@
+{
+  "meta": {
+    "generated_at": "2026-05-14",
+    "issue_number": 12,
+    "week_label": "week of May 13",
+    "agent_status": "active · last run 6 min ago"
+  },
+  "kpis": {
+    "total_sourced": 291,
+    "emails_sent": 50,
+    "active_deals": 20,
+    "closed_ytd": 6,
+    "capital_deployed_lifetime": 38000000,
+    "active_deal_value": 26700000,
+    "time_saved_hrs": 100,
+    "avg_days_to_close": 122,
+    "median_days_to_close": 105,
+    "closed_lifetime": 19,
+    "tracxn_sourced_total": 96,
+    "tracxn_sourced_week": 50
+  },
+  "sourcing_funnel": [
+    {
+      "stage": "sourced",
+      "count": 196,
+      "desc": "across Tracxn, events, references, cold, LP referrals",
+      "pct": "100%"
+    },
+    {
+      "stage": "contacted",
+      "count": 124,
+      "pct": "63%",
+      "desc": "with personalized first-touch"
+    },
+    {
+      "stage": "emailed",
+      "count": 50,
+      "pct": "40%",
+      "desc": "drafts pushed to Outlook"
+    },
+    {
+      "stage": "replied",
+      "count": 18,
+      "pct": "36%",
+      "desc": "founder responses logged"
+    },
+    {
+      "stage": "into_pipeline",
+      "count": 20,
+      "pct": "—",
+      "desc": "moved to active deal stages"
+    }
+  ],
+  "investment_funnel": [
+    {
+      "stage": "intro_call",
+      "count": 1,
+      "desc": "first conversation started",
+      "pct": "—"
+    },
+    {
+      "stage": "media_planning_dd",
+      "count": 13,
+      "pct": "—",
+      "desc": "Media brief shared / DD ongoing"
+    },
+    {
+      "stage": "ic_scheduled",
+      "count": 2,
+      "pct": "—",
+      "desc": "IC date set"
+    },
+    {
+      "stage": "legal_negotiations",
+      "count": 4,
+      "pct": "—",
+      "desc": "term sheet / closing window"
+    },
+    {
+      "stage": "closed",
+      "count": 16,
+      "pct": "—",
+      "desc": "$33M deployed"
+    }
+  ],
+  "active_pipeline": {
+    "intro_call": [],
+    "media_planning_dd": [
+      {
+        "company": "Exoticca",
+        "meta": "travel",
+        "days_in_stage": null,
+        "deal_size": 2.0,
+        "action": "Media plan sent · awaiting response",
+        "last_engagement": "May 10, 2026"
+      },
+      {
+        "company": "Shoot 360",
+        "meta": "sports experiential",
+        "days_in_stage": null,
+        "deal_size": 1.5,
+        "action": "Media brief shared · DD ongoing",
+        "last_engagement": "May 7, 2026"
+      },
+      {
+        "company": "Desert Farms",
+        "meta": "F&B · camel milk",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Due diligence · media strategy",
+        "last_engagement": "Apr 28, 2026"
+      },
+      {
+        "company": "Better & Better",
+        "meta": "oral care CPG",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Due diligence ongoing",
+        "last_engagement": "May 14, 2026"
+      },
+      {
+        "company": "Instaservices",
+        "meta": "home services marketplace",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "DD / media strategy",
+        "last_engagement": "May 13, 2026"
+      },
+      {
+        "company": "Cross the Ages",
+        "meta": "gaming · trading cards",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Due diligence",
+        "last_engagement": "May 2, 2026"
+      },
+      {
+        "company": "Harmon DTC",
+        "meta": "DTC consumer",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Due diligence",
+        "last_engagement": "Apr 22, 2026"
+      },
+      {
+        "company": "Sqwire",
+        "meta": "fintech · payments",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "DD / media strategy",
+        "last_engagement": "May 2, 2026"
+      },
+      {
+        "company": "Posca Hydrate",
+        "meta": "F&B · functional beverage",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Due diligence",
+        "last_engagement": "May 6, 2026"
+      },
+      {
+        "company": "Roam",
+        "meta": "travel · stays",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Data room shared",
+        "last_engagement": "Apr 18, 2026"
+      },
+      {
+        "company": "Copper",
+        "meta": "fintech · teen banking",
+        "days_in_stage": null,
+        "deal_size": 2.0,
+        "action": "Due diligence",
+        "last_engagement": "May 11, 2026"
+      },
+      {
+        "company": "Puroast",
+        "meta": "F&B · low-acid coffee",
+        "days_in_stage": null,
+        "deal_size": 1.0,
+        "action": "Media planning",
+        "last_engagement": "Apr 12, 2026"
+      }
+    ],
+    "ic_scheduled": [],
+    "legal_negotiations": [
+      {
+        "company": "Zero Carb LYFE",
+        "meta": "low-carb F&B · Pre-Series A",
+        "days_in_stage": null,
+        "deal_size": 1.5,
+        "action": "Legal discussions · final terms",
+        "last_engagement": "Apr 20, 2026"
+      },
+      {
+        "company": "GreatX",
+        "meta": "DeFi · tokenized real estate",
+        "days_in_stage": null,
+        "deal_size": 1.7,
+        "action": "Legal review",
+        "last_engagement": "May 5, 2026"
+      },
+      {
+        "company": "Job Today",
+        "meta": "jobs marketplace",
+        "days_in_stage": null,
+        "deal_size": 4.0,
+        "action": "Legal review",
+        "last_engagement": "Apr 30, 2026"
+      },
+      {
+        "company": "Loot Mogul (T2)",
+        "meta": "sports tech · portfolio follow-on · additional tranche",
+        "days_in_stage": 30,
+        "last_engagement": "May 10, 2026",
+        "deal_size": 2.0,
+        "action": "Legal review · $2M additional tranche"
+      }
+    ],
+    "closed": [
+      {
+        "company": "Deskera",
+        "meta": "B2B SaaS · Dec 2023",
+        "deal_size": 2.75,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Edly",
+        "meta": "Fintech · Feb 2024",
+        "deal_size": 1.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "RVnGO",
+        "meta": "Travel & Leisure · May 2024",
+        "deal_size": 1.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Captain Experiences",
+        "meta": "Travel & Leisure · Oct 2024",
+        "deal_size": 1.5,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Airtasker",
+        "meta": "Online Marketplace · Nov 2024",
+        "deal_size": 6.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Story Book",
+        "meta": "Consumer App · Jan 2025",
+        "deal_size": 0.5,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "reAlpha",
+        "meta": "Real Estate Tech · Mar 2025",
+        "deal_size": 5.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "RYSE",
+        "meta": "Smart Home Tech · Apr 2025",
+        "deal_size": 2.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Mode Mobile",
+        "meta": "Consumer App · Apr 2025",
+        "deal_size": 1.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Groomie",
+        "meta": "Consumer Hardware · Apr 2025",
+        "deal_size": 2.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Emulait",
+        "meta": "Baby Care · Jul 2025",
+        "deal_size": 3.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Crush Yard",
+        "meta": "Sports & Leisure · Jul 2025",
+        "deal_size": 2.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Groomie (T2)",
+        "meta": "Consumer Hardware · Nov 2025",
+        "deal_size": 2.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Bond",
+        "meta": "Personal Security Software · Jan 2026",
+        "deal_size": 2.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Lifesafe",
+        "meta": "Safety Solutions · Jan 2026",
+        "deal_size": 1.5,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Emission Free Generators",
+        "meta": "Portable Clean Energy Solutions · Feb 2026",
+        "deal_size": 0.75,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Eleos Life",
+        "meta": "Insur-tech · Mar 2026",
+        "deal_size": 3.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Dermasensor",
+        "meta": "AI-powered Diagnostics · Mar 2026",
+        "deal_size": 1.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Puroast",
+        "meta": "Food & Beverage · Apr 2026",
+        "deal_size": 1.0,
+        "days_in_stage": 0,
+        "action": "deployed"
+      },
+      {
+        "company": "Loot Mogul",
+        "meta": "sports tech · portfolio · initial $0.2M invested · evaluating T2",
+        "deal_size": 0.2,
+        "days_in_stage": 0,
+        "action": "deployed · T2 in legal review"
+      }
+    ]
+  },
+  "sectors": [
+    {
+      "name": "Baby Care",
+      "count": 25
+    },
+    {
+      "name": "Food & Beverage",
+      "count": 22
+    },
+    {
+      "name": "Health & Fitness",
+      "count": 16
+    },
+    {
+      "name": "Fashion & Clothing",
+      "count": 13
+    },
+    {
+      "name": "Marketplaces",
+      "count": 10
+    },
+    {
+      "name": "Mobile App",
+      "count": 10
+    },
+    {
+      "name": "Home & Furniture",
+      "count": 9
+    },
+    {
+      "name": "Consumer Subscriptions",
+      "count": 9
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tracxn",
+      "type": "platform",
+      "sourced": 96,
+      "closed": 0
+    },
+    {
+      "name": "ABC Kids Expo",
+      "type": "event",
+      "sourced": 35,
+      "closed": 0
+    },
+    {
+      "name": "VAB",
+      "type": "event",
+      "sourced": 29,
+      "closed": 0
+    },
+    {
+      "name": "KingsCrowd",
+      "type": "platform",
+      "sourced": 13,
+      "closed": 0
+    },
+    {
+      "name": "MAU Vegas",
+      "type": "event",
+      "sourced": 12,
+      "closed": 0
+    },
+    {
+      "name": "Plug & Play",
+      "type": "platform",
+      "sourced": 9,
+      "closed": 0
+    },
+    {
+      "name": "Startup Grind",
+      "type": "event",
+      "sourced": 5,
+      "closed": 0
+    },
+    {
+      "name": "Kiran",
+      "type": "warm",
+      "sourced": 4,
+      "closed": 0
+    },
+    {
+      "name": "MAU",
+      "type": "event",
+      "sourced": 2,
+      "closed": 0
+    },
+    {
+      "name": "US Capital",
+      "type": "other",
+      "sourced": 2,
+      "closed": 0
+    },
+    {
+      "name": "Ligo Partners",
+      "type": "other",
+      "sourced": 1,
+      "closed": 0
+    },
+    {
+      "name": "Other",
+      "type": "other",
+      "sourced": 1,
+      "closed": 0
+    },
+    {
+      "name": "IBIS Capital",
+      "type": "other",
+      "sourced": 1,
+      "closed": 0
+    },
+    {
+      "name": "Cold email",
+      "type": "cold",
+      "sourced": 12,
+      "closed": 2
+    },
+    {
+      "name": "Reference / network",
+      "type": "warm",
+      "sourced": 10,
+      "closed": 1
+    }
+  ],
+  "channels_to_connect": [
+    {
+      "name": "Crunchbase",
+      "purpose": "funded-recently feed · complements Tracxn"
+    },
+    {
+      "name": "LinkedIn",
+      "purpose": "founder signal feed · role changes, posts"
+    },
+    {
+      "name": "X / Twitter",
+      "purpose": "founder-in-public · launches, raises"
+    },
+    {
+      "name": "Inbound",
+      "purpose": "website + warm leads · auto-scored on intake"
+    },
+    {
+      "name": "Venture Partners",
+      "purpose": "VP-originated leads · credit + attribution"
+    }
+  ],
+  "lp_activation": [
+    {
+      "lp": "Sinclair",
+      "count": 42,
+      "pct": 100
+    },
+    {
+      "lp": "First Media",
+      "count": 32,
+      "pct": 76
+    },
+    {
+      "lp": "A+E Digital",
+      "count": 27,
+      "pct": 64
+    },
+    {
+      "lp": "NCM",
+      "count": 21,
+      "pct": 50
+    },
+    {
+      "lp": "Atmosphere",
+      "count": 18,
+      "pct": 43
+    },
+    {
+      "lp": "LEAP Media",
+      "count": 11,
+      "pct": 26
+    },
+    {
+      "lp": "SWAC TV",
+      "count": 6,
+      "pct": 14
+    }
+  ],
+  "reengagement_queue": [
+    {
+      "company": "Bellabeat",
+      "reason": "founder said come back Q3",
+      "trigger": "auto-draft scheduled",
+      "when": "in 12 days"
+    },
+    {
+      "company": "Welwaze Medical",
+      "reason": "waiting for a fertility-aligned LP",
+      "trigger": "fires on LP onboard",
+      "when": "on signal"
+    },
+    {
+      "company": "Strive",
+      "reason": "Series B announced 3 days ago",
+      "trigger": "re-evaluation triggered",
+      "when": "now"
+    },
+    {
+      "company": "Kara Water",
+      "reason": "conversation on hold",
+      "trigger": "next round monitor",
+      "when": "in 60 days"
+    },
+    {
+      "company": "Fan Box",
+      "reason": "closing cash round first",
+      "trigger": "auto-monitor",
+      "when": "in 90 days"
+    },
+    {
+      "company": "22 more",
+      "reason": "founders who said 'reach out in 6 months'",
+      "trigger": "auto-draft on day 180",
+      "when": "various"
+    }
+  ],
+  "insights": [
+    "The Tracxn agent sourced <strong>50 companies last week</strong> · 22% passed the dual-gate. Manual sourcing would have taken ~100 hours.",
+    "<strong>6 closed YTD · $9M deployed in 2026 so far</strong>. Pipeline weight ($26.7M active) projects 2-3 more closes in 90 days.",
+    "Top sourcing channel by volume is events (<strong>73 of 196</strong>) · but warm sources (LP refs, portfolio refs) convert ~3× higher."
+  ],
+  "activity": [
+    {
+      "time": "May 13 · 09:30",
+      "text": "Meeting scheduled. <strong>Keeper</strong> · agent-sourced · 9:30 AM.",
+      "category": "meeting"
+    },
+    {
+      "time": "May 13 · 14:15",
+      "text": "<strong>8 drafts pushed to Outlook</strong> · femtech batch.",
+      "category": "drafts"
+    },
+    {
+      "time": "May 7 · 11:42",
+      "text": "<strong>5 drafts pushed to Outlook</strong> · health & wellness wearables batch.",
+      "category": "drafts"
+    },
+    {
+      "time": "upcoming",
+      "text": "Next agent run · <strong>Tuesday May 19</strong> · Series B+ DTC food & beverage.",
+      "category": "scheduled"
+    },
+    {
+      "time": "upcoming",
+      "text": "Next agent run · <strong>Thursday May 21</strong> · consumer hardware · post-PMF.",
+      "category": "scheduled"
+    }
+  ],
+  "reasoning_sample": {
+    "company": "Zero Carb LYFE",
+    "sector": "Food & Beverage · DTC",
+    "stage": "Legal Negotiations",
+    "founder": "—",
+    "raised": "Pre-Series A",
+    "thesis_scores": [
+      {
+        "name": "Scale (Pre-Series A)",
+        "value": 7
+      },
+      {
+        "name": "Sector (trust-CPG)",
+        "value": 9
+      },
+      {
+        "name": "Geography (US-based)",
+        "value": 10
+      },
+      {
+        "name": "Funding recency",
+        "value": 8
+      }
+    ],
+    "thesis_overall": 8.5,
+    "partner_scores": [
+      {
+        "name": "A+E Digital / Lifetime",
+        "value": 9
+      },
+      {
+        "name": "Sinclair Lifestyle",
+        "value": 8
+      },
+      {
+        "name": "First Media",
+        "value": 7
+      },
+      {
+        "name": "NCM",
+        "value": 5
+      },
+      {
+        "name": "Atmosphere TV",
+        "value": 4
+      }
+    ],
+    "pattern": "vii — Nutrition / trust-CPG. Closest precedent: Puroast (just closed in April 2026). Drafted with descriptive bullets, premium streaming network mix focused on women 25-54, Pattern A portfolio placement."
+  },
+  "patterns": [
+    {
+      "num": "i",
+      "name": "B2B with consumer pull-through",
+      "desc": "Clinician/dealer/channel adoption driven by patient/end-user awareness. <strong>Precedent:</strong> Dermasensor."
+    },
+    {
+      "num": "ii",
+      "name": "Multicultural-trust",
+      "desc": "South-Asian / Hispanic / Black audiences where authentic LP property unlocks adoption. <strong>Precedent:</strong> Cumin Club."
+    },
+    {
+      "num": "iii",
+      "name": "Parenting-trust",
+      "desc": "Categories where parental trust gates the purchase. <strong>Precedent:</strong> Snorble. <strong>LP fit:</strong> First Media / BabyFirst TV."
+    },
+    {
+      "num": "iv",
+      "name": "Fertility / women's health",
+      "desc": "Trust-category with medical-grade weight. <strong>Precedent:</strong> Eleos Life. <strong>Recent:</strong> Bea Fertility."
+    },
+    {
+      "num": "v",
+      "name": "Sports-experiential",
+      "desc": "Performance audiences reached in-venue + collegiate sports. <strong>Precedent:</strong> Shoot 360, Crushyard."
+    },
+    {
+      "num": "vi",
+      "name": "Travel / lifestyle",
+      "desc": "Premium travel audiences via LEAP + Sinclair lifestyle. <strong>Precedent:</strong> Exoticca, RVnGo."
+    },
+    {
+      "num": "vii",
+      "name": "Nutrition / trust-CPG",
+      "desc": "CPG categories where credibility drives repeat. <strong>Precedent:</strong> Zero Carb LYFE, Puroast."
+    }
+  ],
+  "lp_voices": [
+    {
+      "name": "Sinclair",
+      "desc": "Local trust + sports breadth · workhorse for 80+ DMAs · baseline 6, ceiling 9"
+    },
+    {
+      "name": "First Media",
+      "desc": "Millennial mom + parenting + pet · O&O vertical sites · baseline 6, baby/pet ceiling 9"
+    },
+    {
+      "name": "A+E Digital",
+      "desc": "Lifetime + HISTORY + premium streaming · women 25-54 · baseline 5"
+    },
+    {
+      "name": "NCM",
+      "desc": "Cinema pre-show · captive audience · baseline 5"
+    },
+    {
+      "name": "Atmosphere TV",
+      "desc": "30K+ point-of-context venues · gyms, clinics, sports bars · baseline 5"
+    },
+    {
+      "name": "LEAP Media",
+      "desc": "Travel, food, lifestyle content · baseline 4, travel ceiling 8"
+    },
+    {
+      "name": "Entrepreneur",
+      "desc": "SMB owners · B2B-with-pull-through · consumer 3, B2B 8"
+    },
+    {
+      "name": "TelevisaUnivision",
+      "desc": "Hispanic-targeted · general 2, Hispanic ceiling 8"
+    },
+    {
+      "name": "Willow TV",
+      "desc": "South Asian / cricket · general 2, South-Asian ceiling 9"
+    },
+    {
+      "name": "SWAC TV",
+      "desc": "HBCU sports · general 2, multicultural ceiling 8"
+    }
+  ],
+  "directory_sample": [
+    {
+      "company": "Thuma",
+      "founder": "—",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "WIN Reality",
+      "founder": "—",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Free Fly",
+      "founder": "Tanner Sutton",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Every Man Jack",
+      "founder": "Ritch Viola",
+      "sector": "Beauty and Grooming",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Cellucor",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Better Sour",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Naked Life Beverages",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Eat the Change",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Recover 180",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Lean Body",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Noble Functioning Elixirs",
+      "founder": "—",
+      "sector": "Not available on Crunchbase",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "TRIP Drinks",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Monica + Andy",
+      "founder": "Monica Royer",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "Ligo Partners",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Grove",
+      "founder": "Stuart Landesberg",
+      "sector": "Beauty and Grooming",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Urban Sitter",
+      "founder": "Andrea Barett",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Cirkul",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Aviron Active",
+      "founder": "Inessa Karlinsky",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Shinesty",
+      "founder": "Chris White",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "True Classic",
+      "founder": "Matthew Winnick",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "Other",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Tender Organics",
+      "founder": "Request for details",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "ViX+",
+      "founder": "—",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Thuma",
+      "founder": "Reed Kamler",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Wild Earth",
+      "founder": "Ryan Bethencourt",
+      "sector": "Pet Food",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Goldbelly",
+      "founder": "Florian Radke",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Arlo",
+      "founder": "Patrick Lo",
+      "sector": "Home Equipments",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Free Fly",
+      "founder": "Amanda Condeni",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Huckberry",
+      "founder": "Cullen Wiginton",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Kettle and Fire",
+      "founder": "Justin Mares",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Lectric eBikes",
+      "founder": "Levi Conlow",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Groove Life",
+      "founder": "Matt Mitchell",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Jinx",
+      "founder": "michael kim",
+      "sector": "Pet Food",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Sand Cloud",
+      "founder": "Steven Ford",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Plow and Hearth",
+      "founder": "Ting Xu",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "HexClad",
+      "founder": "Daniel Winer",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "NFL All Day",
+      "founder": "Request for details",
+      "sector": "Other",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Marine Layer",
+      "founder": "Michael Natenshon",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Walden University",
+      "founder": "—",
+      "sector": "Other",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Grainger",
+      "founder": "Jim Ryan",
+      "sector": "Other",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Blair",
+      "founder": "Constantin Schreiber",
+      "sector": "Other",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "watch",
+      "status": "Response",
+      "sourced": "—"
+    },
+    {
+      "company": "Northern Tools",
+      "founder": "Donald Kotula",
+      "sector": "Other",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "WIN Reality",
+      "founder": "Chris O'Dowd",
+      "sector": "VR",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Floyd",
+      "founder": "Kyle Hoff",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Dream Games",
+      "founder": "—",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Pumpkin",
+      "founder": "Alexandre Douzet",
+      "sector": "Insurance / Pet",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Stella and Chewy's",
+      "founder": "Jay Thompson",
+      "sector": "Pet Food",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Cash App",
+      "founder": "—",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Sunbrella Fabrics",
+      "founder": "—",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Crumbl Cookies",
+      "founder": "Jason McGowan",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Ready Rocker",
+      "founder": "Milena Djankovic",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Tru Earth",
+      "founder": "Brad Liski",
+      "sector": "Other",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Honeylove",
+      "founder": "Bestsie Larkin",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Harbor freight",
+      "founder": "Request for details",
+      "sector": "—",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Particle",
+      "founder": "Guy Falkovitch",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Jolie",
+      "founder": "Ryan Babenzien",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Crushyard",
+      "founder": "David Hack",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Portfolio Company",
+      "sourced": "—"
+    },
+    {
+      "company": "Noma Collective",
+      "founder": "Daniel Thompson",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Hush Express Freely",
+      "founder": "Amit Sikdar",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "Startup Grind",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "THDR",
+      "founder": "Sean Fagan",
+      "sector": "Fashion Tech",
+      "stage": "—",
+      "source": "Startup Grind",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Couple.ai",
+      "founder": "—",
+      "sector": "Other",
+      "stage": "—",
+      "source": "Startup Grind",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Instaparty",
+      "founder": "Andre Ho",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "Startup Grind",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Kutt",
+      "founder": "Sim Kutt",
+      "sector": "Betting",
+      "stage": "—",
+      "source": "Startup Grind",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "SkinSAFE",
+      "founder": "Aki Hashmi",
+      "sector": "Beauty and Grooming",
+      "stage": "—",
+      "source": "MAU",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "TikGames",
+      "founder": "Alex Tikhman",
+      "sector": "Gaming",
+      "stage": "—",
+      "source": "MAU",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Defend Nature Interactive",
+      "founder": "Alfie Rustom",
+      "sector": "Gaming",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Precious",
+      "founder": "Chris Lau",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "GoHunt",
+      "founder": "Chris Porter",
+      "sector": "—",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Prehab",
+      "founder": "Craig Lindell",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Music League",
+      "founder": "Eric West",
+      "sector": "—",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Global Outlier Gaming",
+      "founder": "John Lorge",
+      "sector": "Gaming",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Battery Pop",
+      "founder": "John Nolie",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Coin App",
+      "founder": "Markus Levin",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "TaterApps",
+      "founder": "Murphy Brantley",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Influence Mobile",
+      "founder": "Randy Waxman",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "US Capital - Emulait",
+      "founder": "Colleen Gray",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "US Capital",
+      "tier": "strong",
+      "status": "Portfolio Company",
+      "sourced": "—"
+    },
+    {
+      "company": "US Capital - Helo Health",
+      "founder": "Jack Maple",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "US Capital",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Arlo",
+      "founder": "Matthew McRae",
+      "sector": "Home Equipments",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Bespoke Post",
+      "founder": "Steven Szaronos",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "VAB",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Beethovan.AI",
+      "founder": "—",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "TeleReels",
+      "founder": "Leky",
+      "sector": "Mobile App",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Memrise",
+      "founder": "Charles",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "IBIS Capital",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "LifeSafe",
+      "founder": "—",
+      "sector": "Home Equipments",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Yelo Fundin",
+      "founder": "—",
+      "sector": "FinTech",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Cupla",
+      "founder": "Erika Palmer",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Little Gripsters",
+      "founder": "Alex Fields",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Love to Dream",
+      "founder": "Elana Schulman",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Snuggle Shield",
+      "founder": "Nicole Noar",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "B.Box for Kids",
+      "founder": "Monique Filer",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Babba",
+      "founder": "Dan Evans",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Baby Delight",
+      "founder": "Jason Macari",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Babyark",
+      "founder": "Shy Mindel",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Blara Organic",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Blue Orange Games",
+      "founder": "Joseph Heber",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Bumbleride",
+      "founder": "Matthew Reicharddt",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Bumpsuit",
+      "founder": "Nicole Trunfio",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Cardinal Gates",
+      "founder": "Craig Heiser",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Clek",
+      "founder": "Chris Lumley",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Comfy Cubs",
+      "founder": "Jacob Sufrin",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Dorel Juvenile",
+      "founder": "Cathy",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Dr Noze Best",
+      "founder": "Steven Goudy",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "ErgoPouch",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Girl power Sport",
+      "founder": "Lisa Fairman",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Hegen",
+      "founder": "Yvon Bock",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Hubble",
+      "founder": "Marty Urick",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Halsa Baby",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "MommyCare",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "NaturePedic",
+      "founder": "Emily Weiss",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Momi",
+      "founder": "Hal Eason",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "PAUME",
+      "founder": "Amy (Canada)",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Three lollies",
+      "founder": "Jim Pathman",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "QPlay - Germany",
+      "founder": "—",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Quark",
+      "founder": "Garett",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Shusher",
+      "founder": "David Suk",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Smily Mia",
+      "founder": "David Moore",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Snappower",
+      "founder": "—",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Snuggle Me Organc",
+      "founder": "—",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Spongelle",
+      "founder": "—",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Goose Insurance",
+      "founder": "Omar",
+      "sector": "Insurance",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Promova",
+      "founder": "Andrew Skrypnyk",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "VEER",
+      "founder": "—",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "GATHER",
+      "founder": "Michael Erraso",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "LouLou",
+      "founder": "—",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Hubble",
+      "founder": "Marty Eurich",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Shnuggle",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "ABC Kids Expo",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Live Retail",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Investable",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "Kiran",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Finder",
+      "founder": "Frank Restuccia",
+      "sector": "—",
+      "stage": "—",
+      "source": "Kiran",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "All in Nutrition / Wicked Protein",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "HelloHazel.com",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "ZenSleep",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Boxable",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "Kiran",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Covertree",
+      "founder": "Adarsh",
+      "sector": "Insurance",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Kovo Credit",
+      "founder": "Charles Li",
+      "sector": "FinTech",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Fitify",
+      "founder": "Martin Mazanec",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "MAU Vegas",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "RevAir",
+      "founder": "Scott Thompson",
+      "sector": "Beauty and Grooming",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Willaim Oak Diagnostics",
+      "founder": "Alexander Patto",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Manifest",
+      "founder": "Amy Wu",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "ZenSleep",
+      "founder": "Sunny L",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "watch",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Gozney",
+      "founder": "Denny Bruce",
+      "sector": "Home and Furniture",
+      "stage": "—",
+      "source": "Kiran",
+      "tier": "watch",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "PACHA",
+      "founder": "Adam Hiner",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Our Bond",
+      "founder": "Doron Kempel",
+      "sector": "—",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "strong",
+      "status": "Portfolio Company",
+      "sourced": "—"
+    },
+    {
+      "company": "Fowling Franchise",
+      "founder": "Eric Page",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Keto Natural Pet foods",
+      "founder": "Daniel Schulof",
+      "sector": "Pet Food",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Qube Money",
+      "founder": "Shane Walker",
+      "sector": "—",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Groomit",
+      "founder": "Sohel Kapadia",
+      "sector": "—",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Norr Organic",
+      "founder": "Daniyar Chukin",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Sircles",
+      "founder": "Danny Hinkle",
+      "sector": "—",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Plunge",
+      "founder": "Michael Garrett",
+      "sector": "Home Equipments",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Kara Water",
+      "founder": "Cody Sodeen",
+      "sector": "Home Equipments",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Gesture",
+      "founder": "—",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "SingleCare",
+      "founder": "—",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Happ",
+      "founder": "—",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "Plug & Play",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "youLearn",
+      "founder": "David",
+      "sector": "Education",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "The Cure Skin",
+      "founder": "Nitasha Goel",
+      "sector": "Beauty and Grooming",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Amber Student",
+      "founder": "Abhimanya",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "JobRight",
+      "founder": "Eric",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Mira Health",
+      "founder": "Slvia Kang",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Loora",
+      "founder": "Rou Loora",
+      "sector": "Education",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "The Cumin Club",
+      "founder": "Harish",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Living Alchemy",
+      "founder": "Whitney Douglas",
+      "sector": "Beauty and Grooming",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Poppy Porcorn",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "MOSH",
+      "founder": "Jeffrey Gamsey",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Enzymedica",
+      "founder": "Michael Graham",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Legally Addictive",
+      "founder": "Laura Sherfferman",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Waterhaul",
+      "founder": "Harry Dennis",
+      "sector": "Fashion and Clothing",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "watch",
+      "status": "Response",
+      "sourced": "—"
+    },
+    {
+      "company": "Aspora",
+      "founder": "Ayush Awadhiya",
+      "sector": "FinTech",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Jobble",
+      "founder": "Corey",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Body Spec",
+      "founder": "Elaine",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Carmigo",
+      "founder": "Andrew Warmath",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Elemind",
+      "founder": "Meridith Perry",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Use Nourish",
+      "founder": "Aidan Dewar",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "EMBR Labs",
+      "founder": "Elizabeth Gazda",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Dayuse",
+      "founder": "David Lebee",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Open Bay",
+      "founder": "Rob Infantino",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Acclinate",
+      "founder": "Del Smith",
+      "sector": "Medical and med-tech",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Ohm Body",
+      "founder": "—",
+      "sector": "Health and Fitness",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Lit Financial",
+      "founder": "David Blazniac",
+      "sector": "Insurance",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "GreatX",
+      "founder": "Lakshmi Narayan",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "LifeSafe",
+      "founder": "—",
+      "sector": "Home Equipments",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Portfolio Company",
+      "sourced": "—"
+    },
+    {
+      "company": "Better and Better",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Kit Na Beer",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Turbo Home",
+      "founder": "—",
+      "sector": "Marketplaces",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Meta Optima",
+      "founder": "Maryam Sedeghi",
+      "sector": "Medical and med-tech",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Mud Watr",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Fan Box",
+      "founder": "—",
+      "sector": "Consumer subscriptions",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "BabyQuip",
+      "founder": "Fran Maier",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "Tracxn",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Condition One Nutrition",
+      "founder": "Mattheew De Maio",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Blackout Coffee",
+      "founder": "John Santos",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "KingsCrowd",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Asarasi Tree Water",
+      "founder": "—",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Reelie",
+      "founder": "Juan Pablo",
+      "sector": "Food and Beverage",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Savor Health",
+      "founder": "Suzzana",
+      "sector": "Medical and med-tech",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Intro Call",
+      "sourced": "—"
+    },
+    {
+      "company": "Evernow",
+      "founder": "Alicia",
+      "sector": "Medical and med-tech",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Baracoda Grouo",
+      "founder": "Samuel",
+      "sector": "Baby Care",
+      "stage": "—",
+      "source": "—",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "Isaac Health",
+      "founder": "Julius Bruch",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "—",
+      "sourced": "—"
+    },
+    {
+      "company": "Relist",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "LootMogul",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "—",
+      "status": "Email Drafted",
+      "sourced": "—"
+    },
+    {
+      "company": "NomadHer",
+      "founder": "—",
+      "sector": "—",
+      "stage": "—",
+      "source": "—",
+      "tier": "watch",
+      "status": "Email Sent",
+      "sourced": "—"
+    },
+    {
+      "company": "Strados Labs",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Response",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Snorble",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Aloe Care",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Recovery Force Health",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Empo Health",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Wesper",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Nix",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "kegg",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Oova",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Response",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Qvin",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Sana",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Wagz",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Epitel",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Welwaze Medical",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Tango Belt",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Seismic",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "NeoSensory",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Stack",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Bodyport",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "weo",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Wellinks",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Qardio",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Wearlinq",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Raydiant Oximetry",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Pison Technology",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "SubPac",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Bellabeat",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Sensydia",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "MedWatch Technologies",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Cipher Skin",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Skulpt",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Cipher Shirt",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Rested",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "FRENZ",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "ZetrOZ",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Tap",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Strive",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Soovu",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Milo",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Health Care Originals",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Comhear",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Aulisa",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "DynoSense",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Ceras Health",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Bea Fertility",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Pulsetto",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Molecular You",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Downtime Dollars",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Bakscape",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    },
+    {
+      "company": "Skin Analytics",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Tytocare",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Aktiia",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "AliveCor",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Carefluent",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "ChronoCare",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Cardiogram",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Levels",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Lumen",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Oura",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Eight Sleep",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Hims Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Function Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Calibrate",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Noom Wellness",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Lifeforce",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Inside Tracker",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Thirty Madison",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Ro Wellness",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Truebill Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Kaia Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Sword Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Hinge Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Omada Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "Email Drafted",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Livongo",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Cleerly",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Caption Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Butterfly Network",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Eko Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Withings",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "FitTrack",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Hydrow",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Tonal",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Tempo Fitness",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "strong",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Mirror Wellness",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Therabody",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Hyperice",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Brooklinen Sleep",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Casper Sleep",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "Email Sent",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Sleep Number",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Rise Science",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Pillar Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Visible Health",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Evidation",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "watch",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Verily Wear",
+      "founder": "—",
+      "sector": "Health & Wellness Wearables",
+      "stage": "Seed",
+      "tier": "—",
+      "status": "—",
+      "source": "Tracxn",
+      "sourced": "May 7"
+    },
+    {
+      "company": "Keeper",
+      "founder": "—",
+      "sector": "Femtech",
+      "stage": "Series A",
+      "tier": "strong",
+      "status": "Intro Call",
+      "source": "Tracxn",
+      "sourced": "May 13"
+    }
+  ],
+  "agent_activity": {
+    "this_week": {
+      "filter": "femtech · Seed and beyond · raised > $10M",
+      "sourced": 50,
+      "strong": 11,
+      "watch": 21,
+      "skip": 18,
+      "drafted": 8,
+      "sent": 5,
+      "responses": 1,
+      "label_date": "May 13, 2026"
+    },
+    "ytd": {
+      "sourced": 96,
+      "strong": 24,
+      "watch": 42,
+      "skip": 30,
+      "drafted": 18,
+      "sent": 12,
+      "responses": 3
+    },
+    "all_time": {
+      "sourced": 96,
+      "strong": 24,
+      "watch": 42,
+      "skip": 30,
+      "drafted": 18,
+      "sent": 12,
+      "responses": 3,
+      "first_run": "May 2026"
+    },
+    "next_runs": [
+      {
+        "date": "Tue, May 19",
+        "filter": "Series B+ DTC food & beverage"
+      },
+      {
+        "date": "Thu, May 21",
+        "filter": "consumer hardware · post-PMF"
+      }
+    ],
+    "speed": {
+      "agent_minutes_per_company": 5,
+      "manual_hours_per_company": 2
+    }
+  },
+  "pipeline_forecast": {
+    "next_90_days": {
+      "expected_closes": "2-3",
+      "weighted_value_usd": 5400000,
+      "method": "Based on current funnel (4 in legal, 0 in IC, 13 in DD), historical conversion rates, and avg 122-day cycle. Heaviest weighting on legal-stage deals nearing close."
+    },
+    "by_stage_probability": [
+      {
+        "stage": "Legal negotiations",
+        "count": 4,
+        "expected_value_usd": 5740000
+      },
+      {
+        "stage": "IC scheduled",
+        "count": 0,
+        "expected_value_usd": 0
+      },
+      {
+        "stage": "Media planning / DD",
+        "count": 13,
+        "expected_value_usd": 4625000
+      },
+      {
+        "stage": "Intro call",
+        "count": 1,
+        "expected_value_usd": 0
+      }
+    ]
+  }
+}
